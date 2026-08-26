@@ -1,0 +1,76 @@
+# Google Cloud Run
+
+Google Cloud Run is a fully managed serverless platform for deploying and running containerized applications.
+
+Key Features:
+- Fully managed serverless execution
+- Automatic scaling from zero
+- HTTPS by default
+- Container-based deployments
+- Pay only for requests processed
+- Supports any language that runs inside a container
+
+Deployment Requirements:
+- The application must listen on the port specified by the PORT environment variable.
+- Containers should bind to 0.0.0.0 instead of localhost.
+- Docker images can be deployed directly from Artifact Registry.
+
+# Gemini API
+
+Gemini models provide multimodal generative AI capabilities.
+
+Common models:
+- gemini-2.5-flash
+- gemini-2.5-pro
+- gemini-2.0-flash
+
+Best Practices:
+- Validate API keys before making requests.
+- Use streaming responses for improved user experience.
+- Keep prompts concise and grounded.
+- Avoid sending unnecessary context.
+
+# Retrieval-Augmented Generation (RAG)
+
+RAG improves response accuracy by providing relevant external context.
+
+Workflow:
+1. Load the knowledge base.
+2. Retrieve relevant context.
+3. Inject the context into the prompt.
+4. Generate a grounded response.
+
+Rules:
+- Responses must rely only on the supplied context.
+- If the answer is unavailable, state that the knowledge base does not contain sufficient information.
+- Do not fabricate information.
+
+# Google Agent Development Kit (ADK)
+
+Google ADK provides a framework for building AI agents.
+
+Capabilities:
+- Agent orchestration
+- Tool integration
+- Multi-agent workflows
+- Memory support
+- Extensible architecture
+
+This project currently implements a single-agent RAG architecture designed for future ADK integration.
+
+# Security
+
+- Store API keys using environment variables or Secret Manager.
+- Never hardcode secrets.
+- Do not expose sensitive information in logs.
+- Validate all user input before processing.
+
+# Cloud Logging
+
+Cloud Run automatically collects stdout and stderr logs.
+
+Recommended:
+- Log startup events.
+- Log warnings and errors.
+- Avoid logging secrets.
+- Use structured logging where appropriate.

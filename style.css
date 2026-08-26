@@ -1,0 +1,888 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+/* ============================================================
+   RAG AGENT PRO — STITCH VISUAL SYSTEM
+   ============================================================ */
+
+html,
+body,
+[data-testid="stAppViewContainer"],
+[data-testid="stApp"] {
+    font-family: 'Inter', sans-serif !important;
+    background: #f8f9ff !important;
+    color: #191b23 !important;
+}
+
+/* ------------------------------------------------------------
+   STREAMLIT SHELL
+   ------------------------------------------------------------ */
+
+#MainMenu,
+footer,
+header {
+    visibility: hidden !important;
+}
+
+[data-testid="stAppViewContainer"] {
+    background:
+        radial-gradient(
+            circle at 12% 20%,
+            rgba(175,198,255,0.28) 0%,
+            rgba(175,198,255,0.10) 25%,
+            transparent 58%
+        ),
+        radial-gradient(
+            circle at 88% 28%,
+            rgba(208,231,234,0.12) 0%,
+            transparent 58%
+        ),
+        radial-gradient(
+            ellipse at 78% 90%,
+            rgba(175,198,255,0.25) 0%,
+            rgba(208,231,234,0.12) 35%,
+            transparent 65%
+        ) !important;
+}
+
+/* ------------------------------------------------------------
+   SIDEBAR
+   ------------------------------------------------------------ */
+
+section[data-testid="stSidebar"] {
+    width: 287px !important;
+    min-width: 287px !important;
+    background: rgba(255,255,255,0.62) !important;
+    backdrop-filter: blur(20px) !important;
+    -webkit-backdrop-filter: blur(20px) !important;
+    border-right: 1px solid rgba(255,255,255,0.75) !important;
+    box-shadow: 4px 0 24px rgba(18,28,42,0.025) !important;
+}
+
+section[data-testid="stSidebar"] > div {
+    padding: 0 !important;
+    max-width: none !important;
+}
+
+section[data-testid="stSidebar"] .block-container {
+    padding: 0 18px 18px 18px !important;
+    max-width: none !important;
+}
+
+/* ------------------------------------------------------------
+   BRAND
+   ------------------------------------------------------------ */
+
+.stitch-brand {
+    padding: 24px 8px 20px 8px;
+    border-bottom: 1px solid rgba(114,119,133,0.10);
+    margin-bottom: 22px;
+}
+
+.stitch-brand-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.stitch-brand-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: rgba(18,97,213,0.10);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #1261d5;
+    font-size: 17px;
+}
+
+.stitch-brand-title {
+    color: #191b23;
+    font-size: 18px;
+    line-height: 1.1;
+    font-weight: 700;
+}
+
+.stitch-brand-subtitle {
+    margin-top: 4px;
+    color: #727785;
+    font-size: 9px;
+    line-height: 1.2;
+    font-weight: 700;
+    letter-spacing: 0.10em;
+    text-transform: uppercase;
+}
+
+/* ------------------------------------------------------------
+   SIDEBAR LABELS
+   ------------------------------------------------------------ */
+
+.stitch-sidebar-section {
+    margin-bottom: 20px;
+}
+
+.stitch-sidebar-label {
+    color: #424654;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+}
+
+.stitch-status {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 7px;
+    padding-left: 17px;
+    color: #e57a00;
+    font-size: 11px;
+    font-weight: 500;
+}
+
+.stitch-dot-orange {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #e57a00;
+}
+
+/* ------------------------------------------------------------
+   NAVIGATION
+   ------------------------------------------------------------ */
+
+.stitch-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    margin-bottom: 22px;
+}
+
+.stitch-nav-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 11px;
+    border-radius: 10px;
+    color: #424654;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.stitch-nav-item.active {
+    background: rgba(18,97,213,0.10);
+    color: #1261d5;
+    font-weight: 700;
+}
+
+/* ------------------------------------------------------------
+   NATIVE STREAMLIT WIDGETS
+   ------------------------------------------------------------ */
+
+section[data-testid="stSidebar"] label {
+    color: #424654 !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+}
+
+section[data-testid="stSidebar"] input {
+    color: #191b23 !important;
+    background: rgba(255,255,255,0.72) !important;
+    border-radius: 10px !important;
+}
+
+section[data-testid="stSidebar"] [data-testid="stSelectbox"] > div {
+    border-radius: 10px !important;
+    background: rgba(255,255,255,0.72) !important;
+}
+
+section[data-testid="stSidebar"] [data-testid="stSlider"] {
+    padding-top: 0 !important;
+}
+
+section[data-testid="stSidebar"] hr {
+    border-color: rgba(114,119,133,0.10) !important;
+}
+
+/* ------------------------------------------------------------
+   MAIN LAYOUT
+   ------------------------------------------------------------ */
+
+[data-testid="stMainBlockContainer"] {
+    max-width: 1100px !important;
+    padding: 40px 40px 140px 40px !important;
+    margin: 0 auto !important;
+}
+
+/* ------------------------------------------------------------
+   STITCH HERO
+   ------------------------------------------------------------ */
+
+.stitch-main {
+    width: 100%;
+}
+
+.stitch-hero {
+    text-align: center;
+    margin: 40px auto 0 auto;
+}
+
+.stitch-hero-icon {
+    width: 58px;
+    height: 58px;
+    margin: 0 auto 18px auto;
+    border-radius: 16px;
+    background: rgba(255,255,255,0.72);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    box-shadow: 0 2px 8px rgba(25,27,35,0.04);
+}
+
+.stitch-hero-title {
+    color: #191b23;
+    font-size: 42px;
+    line-height: 1.1;
+    font-weight: 700;
+    letter-spacing: -0.035em;
+}
+
+.stitch-hero-subtitle {
+    margin-top: 12px;
+    color: #424654;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.stitch-grounding {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 26px;
+    padding: 9px 16px;
+    border-radius: 999px;
+    background: rgba(255,255,255,0.72);
+    color: #65707b;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+/* ------------------------------------------------------------
+   WELCOME CARD
+   ------------------------------------------------------------ */
+
+.stitch-welcome {
+    width: 540px;
+    max-width: 100%;
+    margin: 48px auto 0 auto;
+    padding: 34px 40px;
+    border-radius: 24px;
+    background: rgba(255,255,255,0.78);
+    text-align: center;
+    box-shadow: 0 12px 40px rgba(25,27,35,0.04);
+}
+
+.stitch-welcome-icon {
+    width: 42px;
+    height: 42px;
+    margin: 0 auto 18px auto;
+    border-radius: 50%;
+    background: #edf3fc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+}
+
+.stitch-welcome-title {
+    color: #191b23;
+    font-size: 23px;
+    font-weight: 600;
+}
+
+.stitch-welcome-text {
+    margin-top: 12px;
+    color: #424654;
+    font-size: 16px;
+}
+
+.stitch-welcome-hint {
+    margin-top: 16px;
+    color: #727785;
+    font-size: 11px;
+    line-height: 1.45;
+}
+
+/* ------------------------------------------------------------
+   REMOVE MAIN API WARNING
+   Sidebar already shows API state.
+   ------------------------------------------------------------ */
+
+.stitch-api-warning {
+    display: none !important;
+}
+
+/* Any standalone Streamlit info block produced before the
+   chat interface should not occupy the Stitch main canvas. */
+[data-testid="stMainBlockContainer"] > div > div > [data-testid="stAlert"] {
+    display: none !important;
+}
+
+/* ------------------------------------------------------------
+   CHAT INPUT — CLEAN STITCH VERSION
+   ------------------------------------------------------------ */
+
+/* The fixed Streamlit bottom host */
+[data-testid="stBottom"] {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+}
+
+[data-testid="stBottomBlockContainer"] {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+}
+
+/* Widget position */
+[data-testid="stChatInput"] {
+    position: fixed !important;
+    left: calc(50% + 143px) !important;
+    bottom: 82px !important;
+
+    transform: translateX(-50%) !important;
+
+    width: 900px !important;
+    max-width: calc(100vw - 360px) !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    z-index: 1000 !important;
+}
+
+/* Every relevant chat-input layer */
+[data-testid="stChatInput"] > div,
+[data-testid="stChatInput"] form,
+[data-testid="stChatInput"] form > div,
+[data-testid="stChatInput"] [data-baseweb="textarea"],
+[data-testid="stChatInput"] [data-baseweb="base-input"] {
+    background: #ffffff !important;
+    background-color: #ffffff !important;
+}
+
+/* Outer pill */
+[data-testid="stChatInput"] > div {
+    min-height: 64px !important;
+    padding: 7px 8px 7px 24px !important;
+
+    border: 1px solid rgba(114,119,133,0.10) !important;
+    border-radius: 999px !important;
+
+    box-shadow:
+        0 10px 35px rgba(25,27,35,0.07),
+        0 2px 8px rgba(25,27,35,0.03) !important;
+}
+
+/* Remove every inner dark background */
+[data-testid="stChatInput"] form,
+[data-testid="stChatInput"] [data-baseweb="textarea"],
+[data-testid="stChatInput"] [data-baseweb="base-input"],
+[data-testid="stChatInput"] textarea {
+    border: none !important;
+    box-shadow: none !important;
+    outline: none !important;
+}
+
+/* Text */
+[data-testid="stChatInput"] textarea {
+    background: #ffffff !important;
+    color: #424654 !important;
+
+    font-family: 'Inter', sans-serif !important;
+    font-size: 16px !important;
+
+    min-height: 48px !important;
+    max-height: 48px !important;
+
+    padding: 13px 10px 13px 0 !important;
+}
+
+[data-testid="stChatInput"] textarea::placeholder {
+    color: #b8bfd0 !important;
+    opacity: 1 !important;
+}
+
+/* Button */
+[data-testid="stChatInput"] button {
+    width: 48px !important;
+    height: 48px !important;
+    min-width: 48px !important;
+    min-height: 48px !important;
+
+    margin: 0 !important;
+
+    border: none !important;
+    border-radius: 50% !important;
+
+    background: #1261d5 !important;
+    color: #ffffff !important;
+
+    box-shadow: 0 4px 12px rgba(18,97,213,0.20) !important;
+}
+
+[data-testid="stChatInput"] button:hover {
+    background: #1261d5 !important;
+}
+
+[data-testid="stChatInput"] button svg {
+    width: 21px !important;
+    height: 21px !important;
+}
+
+/* ------------------------------------------------------------
+   FOOTER
+   ------------------------------------------------------------ */
+
+.stitch-footer {
+    position: fixed !important;
+
+    left: calc(50% + 143px) !important;
+    bottom: 38px !important;
+
+    transform: translateX(-50%) !important;
+
+    width: 900px !important;
+    max-width: calc(100vw - 360px) !important;
+
+    text-align: center !important;
+
+    color: #727785 !important;
+    font-size: 11px !important;
+    font-weight: 500 !important;
+
+    background: transparent !important;
+
+    z-index: 999 !important;
+}
+
+/* ------------------------------------------------------------
+   RESPONSIVE
+   ------------------------------------------------------------ */
+
+@media (max-width: 1000px) {
+
+    section[data-testid="stSidebar"] {
+        width: 240px !important;
+        min-width: 240px !important;
+    }
+
+    [data-testid="stChatInput"] {
+        left: 50% !important;
+        width: calc(100vw - 50px) !important;
+        max-width: none !important;
+    }
+
+    .stitch-footer {
+        left: 50% !important;
+        width: calc(100vw - 50px) !important;
+        max-width: none !important;
+    }
+}
+
+@media (max-width: 700px) {
+
+    [data-testid="stMainBlockContainer"] {
+        padding: 25px 20px 130px 20px !important;
+    }
+
+    .stitch-hero-title {
+        font-size: 30px;
+    }
+
+    .stitch-welcome {
+        width: 100%;
+    }
+
+    [data-testid="stChatInput"] {
+        width: calc(100vw - 30px) !important;
+        bottom: 68px !important;
+    }
+
+    .stitch-footer {
+        width: calc(100vw - 30px) !important;
+        bottom: 25px !important;
+    }
+}
+
+
+/* ============================================================
+   FINAL STITCH ALIGNMENT PASS
+   ============================================================ */
+
+/* Sidebar matches Stitch reference */
+section[data-testid="stSidebar"] {
+    width: 270px !important;
+    min-width: 270px !important;
+}
+
+/* Main canvas */
+[data-testid="stMainBlockContainer"] {
+    max-width: 1120px !important;
+    padding-top: 18px !important;
+    padding-left: 40px !important;
+    padding-right: 40px !important;
+}
+
+/* Move hero upward */
+.stitch-hero {
+    margin-top: 18px !important;
+}
+
+/* Stitch hero proportions */
+.stitch-hero-icon {
+    width: 58px !important;
+    height: 58px !important;
+    margin-bottom: 16px !important;
+}
+
+.stitch-hero-title {
+    font-size: 40px !important;
+}
+
+.stitch-hero-subtitle {
+    margin-top: 10px !important;
+    font-size: 18px !important;
+}
+
+.stitch-grounding {
+    margin-top: 22px !important;
+}
+
+/* Welcome card */
+.stitch-welcome {
+    width: 540px !important;
+    margin-top: 42px !important;
+    padding: 32px 40px !important;
+}
+
+/* ------------------------------------------------------------
+   SIDEBAR NATIVE CONTROLS — FORCE STITCH WHITE
+   ------------------------------------------------------------ */
+
+section[data-testid="stSidebar"] [data-testid="stTextInput"] > div {
+    background: #ffffff !important;
+    border-radius: 10px !important;
+    border: 1px solid rgba(114,119,133,0.18) !important;
+}
+
+section[data-testid="stSidebar"] [data-testid="stTextInput"] input {
+    background: #ffffff !important;
+    color: #191b23 !important;
+}
+
+section[data-testid="stSidebar"] [data-testid="stSelectbox"] > div {
+    background: #ffffff !important;
+    border-radius: 10px !important;
+}
+
+section[data-testid="stSidebar"] [data-testid="stSelectbox"] [data-baseweb="select"] > div {
+    background: #ffffff !important;
+    color: #191b23 !important;
+    border: 1px solid rgba(114,119,133,0.18) !important;
+    border-radius: 10px !important;
+}
+
+section[data-testid="stSidebar"] [data-testid="stSelectbox"] input {
+    color: #191b23 !important;
+}
+
+section[data-testid="stSidebar"] [data-testid="stSelectbox"] svg {
+    color: #424654 !important;
+}
+
+/* Sidebar slider */
+section[data-testid="stSidebar"] [data-testid="stSlider"] [role="slider"] {
+    background: #1261d5 !important;
+}
+
+/* Knowledge-base success box */
+section[data-testid="stSidebar"] [data-testid="stAlert"] {
+    background: rgba(255,255,255,0.65) !important;
+    border: 0 !important;
+    color: #424654 !important;
+}
+
+/* Clear button — Stitch blue */
+section[data-testid="stSidebar"] button[kind="secondary"] {
+    border-radius: 10px !important;
+}
+
+/* ------------------------------------------------------------
+   CHAT — MATCH STITCH REFERENCE
+   ------------------------------------------------------------ */
+
+[data-testid="stChatInput"] {
+    left: calc(50% + 135px) !important;
+    bottom: 92px !important;
+    width: 900px !important;
+    max-width: calc(100vw - 330px) !important;
+}
+
+[data-testid="stChatInput"] > div {
+    min-height: 64px !important;
+    padding-left: 22px !important;
+    padding-right: 8px !important;
+    border-radius: 999px !important;
+}
+
+[data-testid="stChatInput"] textarea {
+    font-size: 16px !important;
+}
+
+[data-testid="stChatInput"] button {
+    width: 48px !important;
+    height: 48px !important;
+    min-width: 48px !important;
+    min-height: 48px !important;
+}
+
+/* Footer directly beneath input */
+.stitch-footer {
+    left: calc(50% + 135px) !important;
+    bottom: 48px !important;
+    width: 900px !important;
+    max-width: calc(100vw - 330px) !important;
+}
+
+/* ------------------------------------------------------------
+   STREAMLIT TOP AREA
+   Keep Stitch's Deploy area, remove excess header spacing.
+   ------------------------------------------------------------ */
+
+[data-testid="stHeader"] {
+    background: transparent !important;
+}
+
+/* ------------------------------------------------------------
+   DESKTOP WIDTH
+   ------------------------------------------------------------ */
+
+@media (min-width: 1200px) {
+    section[data-testid="stSidebar"] {
+        width: 270px !important;
+        min-width: 270px !important;
+    }
+
+    [data-testid="stChatInput"] {
+        left: calc(50% + 135px) !important;
+    }
+
+    .stitch-footer {
+        left: calc(50% + 135px) !important;
+    }
+}
+
+/* ============================================================
+   FINAL 3 STITCH FIXES
+   ============================================================ */
+
+/* ------------------------------------------------------------
+   1. DEPLOY — Stitch puts this at the upper-right
+   ------------------------------------------------------------ */
+
+.stitch-deploy {
+    position: fixed !important;
+
+    top: 28px !important;
+    right: 28px !important;
+
+    left: auto !important;
+    margin: 0 !important;
+
+    color: #1261d5 !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+
+    background: transparent !important;
+
+    z-index: 2000 !important;
+}
+
+
+/* ------------------------------------------------------------
+   2. GEMINI API KEY — WHITE STITCH INPUT
+   ------------------------------------------------------------ */
+
+section[data-testid="stSidebar"] [data-testid="stTextInput"] {
+    width: 100% !important;
+}
+
+section[data-testid="stSidebar"] [data-testid="stTextInput"] > div {
+    background: #ffffff !important;
+    background-color: #ffffff !important;
+
+    border: 1px solid rgba(114,119,133,0.18) !important;
+    border-radius: 10px !important;
+
+    box-shadow: none !important;
+}
+
+section[data-testid="stSidebar"] [data-testid="stTextInput"] input {
+    background: #ffffff !important;
+    background-color: #ffffff !important;
+
+    color: #191b23 !important;
+
+    border: none !important;
+    box-shadow: none !important;
+}
+
+section[data-testid="stSidebar"] [data-testid="stTextInput"] input::placeholder {
+    color: #b8bfd0 !important;
+    opacity: 1 !important;
+}
+
+/* Password visibility button */
+section[data-testid="stSidebar"] [data-testid="stTextInput"] button {
+    background: #ffffff !important;
+    background-color: #ffffff !important;
+
+    border: none !important;
+    color: #424654 !important;
+
+    box-shadow: none !important;
+}
+
+section[data-testid="stSidebar"] [data-testid="stTextInput"] button:hover {
+    background: #ffffff !important;
+}
+
+
+/* ------------------------------------------------------------
+   3. CLEAR CONVERSATION — STITCH BLUE BUTTON
+   ------------------------------------------------------------ */
+
+section[data-testid="stSidebar"] button {
+    background: #1261d5 !important;
+    background-color: #1261d5 !important;
+
+    color: #ffffff !important;
+
+    border: 1px solid #1261d5 !important;
+    border-radius: 10px !important;
+
+    font-weight: 600 !important;
+
+    box-shadow: 0 4px 12px rgba(18,97,213,0.16) !important;
+}
+
+section[data-testid="stSidebar"] button:hover {
+    background: #1261d5 !important;
+    background-color: #1261d5 !important;
+    color: #ffffff !important;
+    border-color: #1261d5 !important;
+}
+
+section[data-testid="stSidebar"] button p {
+    color: #ffffff !important;
+}
+
+
+/* ============================================================
+   FINAL API PASSWORD EYE FIX
+   Do NOT style the password-toggle like a sidebar button.
+   ============================================================ */
+
+section[data-testid="stSidebar"]
+[data-testid="stTextInput"]
+button {
+    background: transparent !important;
+    background-color: transparent !important;
+
+    color: #424654 !important;
+
+    border: 0 !important;
+    outline: none !important;
+    box-shadow: none !important;
+
+    width: 42px !important;
+    min-width: 42px !important;
+    height: 38px !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    border-radius: 0 10px 10px 0 !important;
+}
+
+section[data-testid="stSidebar"]
+[data-testid="stTextInput"]
+button:hover,
+section[data-testid="stSidebar"]
+[data-testid="stTextInput"]
+button:focus,
+section[data-testid="stSidebar"]
+[data-testid="stTextInput"]
+button:active {
+    background: transparent !important;
+    background-color: transparent !important;
+    color: #424654 !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    outline: none !important;
+}
+
+/* Keep the actual password field clean */
+section[data-testid="stSidebar"]
+[data-testid="stTextInput"] > div {
+    background: #ffffff !important;
+    border: 1px solid rgba(114,119,133,0.18) !important;
+    border-radius: 10px !important;
+    box-shadow: none !important;
+    overflow: hidden !important;
+}
+
+section[data-testid="stSidebar"]
+[data-testid="stTextInput"] input {
+    background: #ffffff !important;
+    color: #191b23 !important;
+    border: 0 !important;
+    box-shadow: none !important;
+}
+
+
+/* ============================================================
+   FINAL INTERACTION FIX — CHAT INPUT MUST REMAIN CLICKABLE
+   ============================================================ */
+
+[data-testid="stChatInput"] {
+    pointer-events: auto !important;
+    z-index: 99999 !important;
+}
+
+[data-testid="stChatInput"] > div,
+[data-testid="stChatInput"] form,
+[data-testid="stChatInput"] form > div,
+[data-testid="stChatInput"] [data-baseweb="textarea"],
+[data-testid="stChatInput"] [data-baseweb="base-input"],
+[data-testid="stChatInput"] textarea,
+[data-testid="stChatInput"] button {
+    pointer-events: auto !important;
+}
+
+[data-testid="stChatInput"] textarea {
+    user-select: text !important;
+    -webkit-user-select: text !important;
+    cursor: text !important;
+}
+
+[data-testid="stChatInput"] button {
+    cursor: pointer !important;
+}
+
+
